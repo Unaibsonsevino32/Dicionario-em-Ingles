@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>English Dictionary A–Z</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- COVER -->
+    <section class="cover" id="cover">
+      <div class="cover-inner">
+        <div class="cover-icon">📖</div>
+        <h1 class="cover-title">English Dictionary</h1>
+        <p class="cover-subtitle">Dicionário Inglês–Português</p>
+        <div class="cover-divider"></div>
+        <p class="cover-range">A to Z &nbsp;•&nbsp; 30 Palavras por Letra</p>
+        <p class="cover-format">
+          Formato: &nbsp;<span class="example-word">Coffee</span>
+          <span class="slash">/</span> <span class="example-trans">Café</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- NAV ALPHABET -->
+    <nav class="alpha-nav" id="alphaNav">
+      <div class="alpha-nav-inner" id="alphaNavInner"></div>
+    </nav>
+
+    <!-- SEARCH -->
+    <div class="search-bar">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="🔍  Buscar palavra em inglês ou português..."
+      />
+    </div>
+
+    <!-- DICTIONARY PAGES -->
+    <main class="dict-main" id="dictMain"></main>
+
+    <!-- BACK TO TOP -->
+    <button class="back-top" id="backTop" title="Topo">↑</button>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
